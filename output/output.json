@@ -3,8 +3,8 @@
     "domain": "postman.com",
     "status": "success",
     "company_name": "Postman",
-    "company_overview": "Postman is an AI-native platform for API engineering that simplifies the API lifecycle and streamlines collaboration. It provides tools for developers, teams, and AI agents to design, test, document, monitor, and govern APIs.",
-    "target_audience": "Developers, QA engineers, API and platform teams, security and governance teams, and the coding agents they work with.",
+    "company_overview": "Postman is an AI-native platform for API engineering that simplifies each step of the API lifecycle and streamlines collaboration. It is the leading collaboration platform for API development used worldwide.",
+    "target_audience": "Developers, QA engineers, API and platform teams, security and governance teams, and their coding agents.",
     "contact_points": [
       {
         "email": "accommodations@postman.com",
@@ -87,19 +87,19 @@
         "gemini-3.5-flash-lite"
       ],
       "web_searches": 0,
-      "input_tokens": 8804,
-      "output_tokens": 812,
-      "estimated_cost_usd": 0.004672
+      "input_tokens": 8818,
+      "output_tokens": 783,
+      "estimated_cost_usd": 0.004603
     },
     "errors": [],
-    "duration_seconds": 34.6
+    "duration_seconds": 79.1
   },
   {
     "domain": "supabase.com",
     "status": "success",
     "company_name": "Supabase",
-    "company_overview": "Supabase provides an open source Firebase alternative built on top of a Postgres database. It enables developers to add authentication, data APIs, edge functions, realtime data, storage, and vector embeddings.",
-    "target_audience": "The product is built for developers and teams looking to scale production software and applications.",
+    "company_overview": "Supabase provides an open source Postgres database platform with built-in authentication, data APIs, edge functions, and storage. It allows developers to scale applications from passion projects to millions of users.",
+    "target_audience": "Software developers and engineering teams building web applications and production software.",
     "contact_points": [
       {
         "email": "legal@supabase.com",
@@ -125,14 +125,14 @@
     "leadership": [
       {
         "name": "Paul Copplestone",
-        "title": "Co-Founder & Chief Executive Officer",
+        "title": "CEO & Co-Founder",
         "linkedin_url": "https://www.linkedin.com/in/paulcopplestone",
         "source": "web_search",
         "linkedin_source": "web_search"
       },
       {
         "name": "Ant Wilson",
-        "title": "Co-Founder & Chief Technology Officer",
+        "title": "Co-Founder & CTO",
         "linkedin_url": "https://www.linkedin.com/in/ant-wilson-46179937",
         "source": "web_search",
         "linkedin_source": "web_search"
@@ -140,12 +140,12 @@
       {
         "name": "Tracy Lane",
         "title": "General Counsel",
-        "linkedin_url": null,
+        "linkedin_url": "https://www.linkedin.com/in/tracy-lane-5baa7023",
         "source": "website",
-        "linkedin_source": null
+        "linkedin_source": "web_search"
       }
     ],
-    "confidence_score": 0.95,
+    "confidence_score": 0.97,
     "pages": [
       {
         "url": "https://supabase.com/",
@@ -176,22 +176,22 @@
       "llm_calls": 4,
       "models": [
         "gemini-3.5-flash-lite",
-        "openai/gpt-oss-120b"
+        "openai/gpt-oss-20b"
       ],
       "web_searches": 4,
-      "input_tokens": 16265,
-      "output_tokens": 1634,
-      "estimated_cost_usd": 0.008262
+      "input_tokens": 89489,
+      "output_tokens": 1254,
+      "estimated_cost_usd": 0.017801
     },
     "errors": [],
-    "duration_seconds": 20.9
+    "duration_seconds": 33.4
   },
   {
     "domain": "vapi.ai",
-    "status": "partial",
+    "status": "success",
     "company_name": "Vapi",
-    "company_overview": "Vapi provides a platform for building, deploying, and improving voice agents. It offers enterprise-grade infrastructure, orchestration, and real-time monitoring for voice AI applications.",
-    "target_audience": "Developers and enterprises looking to build, test, and deploy voice agents at scale.",
+    "company_overview": "Vapi provides a platform for developers and enterprises to build, deploy, and scale voice agents. The company offers infrastructure for real-time audio orchestration, monitoring, and enterprise-grade configurability.",
+    "target_audience": "Builders, developers, and scaling teams looking to create and deploy voice agents.",
     "contact_points": [
       {
         "email": "support@vapi.ai",
@@ -204,21 +204,35 @@
     ],
     "leadership": [
       {
+        "name": "Jordan Dearsley",
+        "title": "Founder & Chief Executive Officer (CEO)",
+        "linkedin_url": "https://www.linkedin.com/in/jordandearsley",
+        "source": "web_search",
+        "linkedin_source": "web_search"
+      },
+      {
+        "name": "Nikhil Gupta",
+        "title": "Co‑Founder",
+        "linkedin_url": "https://www.linkedin.com/in/nikhilro",
+        "source": "web_search",
+        "linkedin_source": "web_search"
+      },
+      {
         "name": "Jayson Noland",
         "title": "Chief Financial Officer",
-        "linkedin_url": null,
+        "linkedin_url": "https://www.linkedin.com/in/jayson-noland-783736",
         "source": "website",
-        "linkedin_source": null
+        "linkedin_source": "web_search"
       },
       {
         "name": "Nathalie Criou",
         "title": "VP of Product",
-        "linkedin_url": null,
+        "linkedin_url": "https://www.linkedin.com/in/nathaliecriou",
         "source": "website",
-        "linkedin_source": null
+        "linkedin_source": "web_search"
       }
     ],
-    "confidence_score": 0.9,
+    "confidence_score": 0.97,
     "pages": [
       {
         "url": "https://vapi.ai/",
@@ -270,18 +284,17 @@
       }
     ],
     "usage": {
-      "llm_calls": 3,
+      "llm_calls": 5,
       "models": [
-        "gemini-3.5-flash-lite"
+        "gemini-3.5-flash-lite",
+        "openai/gpt-oss-120b"
       ],
-      "web_searches": 0,
-      "input_tokens": 6020,
-      "output_tokens": 540,
-      "estimated_cost_usd": 0.003157
+      "web_searches": 5,
+      "input_tokens": 32532,
+      "output_tokens": 1748,
+      "estimated_cost_usd": 0.013307
     },
-    "errors": [
-      "web search failed: openai/gpt-oss-20b: HTTP 429 RateLimitError; openai/gpt-oss-120b: HTTP 429 RateLimitError"
-    ],
-    "duration_seconds": 16.0
+    "errors": [],
+    "duration_seconds": 43.2
   }
 ]
